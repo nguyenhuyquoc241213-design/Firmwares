@@ -1,0 +1,3 @@
+km0_boot_all.bin	0x08000000
+km4_boot_all.bin	0x08004000
+bw16_scan.bin	        0x08014000
